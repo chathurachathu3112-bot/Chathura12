@@ -1,0 +1,8 @@
+Public class Example
+{
+  public static void maon(String [] args)
+{
+  System .out.println("java program");
+}
+}
+}
